@@ -4,9 +4,6 @@ This project seeks to automate the process of 1) listening to bluetooth thermome
 
 # Architecture
 
-
-# Architecture
-
 ![architecture diagram](https://drive.google.com/uc?id=1Ou8uG74sjDqD0kGYJg5DkD5vumICnveZ)
 
 
