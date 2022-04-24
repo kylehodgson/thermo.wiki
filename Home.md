@@ -1,4 +1,4 @@
-
+# About the thermo project
 This project seeks to automate the process of 1) listening to bluetooth thermometers / hygrometers, and 2) switching smart plugs off an on; particularly when those smart plugs are controlling infrared panel heaters or other inexpensive, safe, electrical heating devices.
 
 
