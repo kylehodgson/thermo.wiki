@@ -49,7 +49,7 @@ Thermo assumes it is being installed on a Raspberry Pi.
 # About the author
 
 ## Climate focused
-I've recently become very interested in the kinds of societal and engineering solutions that we must put in place in order to manage the thin layer of breathable gas that surrounds the rock we live on, which eventually led me to making this project.
+I've recently become very interested in the kinds of societal and engineering challenges that we must solve in order to manage the thin layer of breathable gas that surrounds the rock we live on, which eventually led me to making this project.
 
 ## Software professional
 I work for VNDLY, a Workday company, in a software leadership role. Before that I worked as a consultant for [ThoughtWorks](https://www.thoughtworks.com/). I've written lots of PHP and [.NET](https://www.kylehodgson.com), a decent amount of Java, Python and JavaScript. In a former life I was a UNIX and Linux sysadmin.
