@@ -12,17 +12,12 @@ A jumbo epic sized user story might go something like this:
 > 
 > *Until I get a heat pump.*
 
-This project came about when I became obsessed with the possibility of infrared heat panels (thanks to [Fully Charged](https://www.youtube.com/watch?v=NNITlK7HW0Q) on YouTube); and was unable to find a way to control them with a thermostat. With a nest we could add temperature sensors to different rooms, but that didn't give me the control I wanted.
-
-
 # Architecture
 
 ![architecture diagram](https://drive.google.com/uc?id=1Ou8uG74sjDqD0kGYJg5DkD5vumICnveZ)
 
 
 [Architecture diagram link](https://docs.google.com/drawings/d/1zKq6OufqpD5Jf-5vY8Ynvn4B3upaHokV5EIA2D_sQYk/edit?usp=sharing)
-
-
 
 ## Hardware and Operating System
 Thermo assumes it is being installed on a Raspberry Pi.
@@ -63,23 +58,9 @@ The Zone Manager is a small http service that provides the thermostat UI. It rel
  - Extend the UI to get auto-discovery of devices working and set an initial configuration 
  - Build a "hardware UI"; maybe a small LCD display to extend the pi so that humans can change the temperature without having to go fiddle around with the web interface on their phone
 
-# About the author
-
-## Climate focused
-I've recently become very interested in the kinds of societal and engineering challenges that we must solve in order to manage the thin layer of breathable gas that surrounds the rock we live on, which eventually led me to making this project.
-
-## Software professional
-I work for VNDLY, a Workday company, in a software leadership role. Before that I worked as a consultant for [ThoughtWorks](https://www.thoughtworks.com/). I've written lots of PHP and [.NET](https://www.kylehodgson.com), a decent amount of Java, Python and JavaScript. In a former life I was a UNIX and Linux sysadmin.
-
-## Raspberry Pi enthusiast
-My first foray in to Raspberry Pi was to set up an [ADSB receiver](https://flightaware.com/adsb/stats/site/149019). This project is now my second.
-
-## EV enthusiast
-My wife and I bought a Kia Soul EV back in 2018, and have added an IONIQ5 to the drive way recently. For a bit, my obsession with the IONIQ5 and quest to figure out how to get two chargers working in one home with a modest 100 amp electrical panel led me to create [EV, Eh?](https://www.youtube.com/channel/UCokNaUG1pjHcYoKfL-QHdPw), my YouTube channel.
-
 
 ### My setup now
-
+This project came about when I became obsessed with the possibility of infrared heat panels (thanks to [Fully Charged](https://www.youtube.com/watch?v=NNITlK7HW0Q) on YouTube); and was unable to find a way to control them with a thermostat. With a nest we could add temperature sensors to different rooms, but that didn't give me the control I wanted.
  - Use the nest to do its thing; heating our home. Place one thermometer sensor in a room controlled by the `thermo` system.
  - Set the nest schedule to focus on a `thermo` controlled room over night, but go back to its default during the day / evening while we're using the kitchen, living room, dining room etc
  - Three rooms in our house are "zones" for `thermo`. Two bedrooms, and one office like space.
@@ -97,4 +78,16 @@ More about the hardware we're using
  - The panels are plugged in to kasa smartplugs (which is handy as they have a nice Python API)
  - You could skip the nest sensor bit, and just schedule the nest to switch to 'eco' mode when `thermo` kicks in; however, having the sensor in one of the rooms acts as a failsafe in case I forget to restart the service when I'm monkeying with it (or if the pi gets unplugged)
 
+# About the author
 
+## Climate focused
+I've recently become very interested in the kinds of societal and engineering challenges that we must solve in order to manage the thin layer of breathable gas that surrounds the rock we live on, which eventually led me to making this project.
+
+## Software professional
+I work for VNDLY, a Workday company, in a software leadership role. Before that I worked as a consultant for [ThoughtWorks](https://www.thoughtworks.com/). I've written lots of PHP and [.NET](https://www.kylehodgson.com), a decent amount of Java, Python and JavaScript. In a former life I was a UNIX and Linux sysadmin.
+
+## Raspberry Pi enthusiast
+My first foray in to Raspberry Pi was to set up an [ADSB receiver](https://flightaware.com/adsb/stats/site/149019). This project is now my second.
+
+## EV enthusiast
+My wife and I bought a Kia Soul EV back in 2018, and have added an IONIQ5 to the drive way recently. For a bit, my obsession with the IONIQ5 and quest to figure out how to get two chargers working in one home with a modest 100 amp electrical panel led me to create [EV, Eh?](https://www.youtube.com/channel/UCokNaUG1pjHcYoKfL-QHdPw), my YouTube channel.
