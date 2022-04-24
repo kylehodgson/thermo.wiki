@@ -58,4 +58,4 @@ I work for VNDLY, a Workday company, in a software leadership role. Before that 
 My first foray in to Raspberry Pi was to set up an [ADSB receiver](https://flightaware.com/adsb/stats/site/149019). This project is now my second.
 
 ## EV enthusiast
-My wife and I bought a Kia Soul EV back in 2018, and have added an IONIQ5 to the drive way recently. For a bit, my obsession with the IONIQ5 and quest to figure out how to get two chargers working in one home with a modest panel led me to create [EV, Eh?](https://www.youtube.com/channel/UCokNaUG1pjHcYoKfL-QHdPw), my YouTube channel.
+My wife and I bought a Kia Soul EV back in 2018, and have added an IONIQ5 to the drive way recently. For a bit, my obsession with the IONIQ5 and quest to figure out how to get two chargers working in one home with a modest 100 amp electrical panel led me to create [EV, Eh?](https://www.youtube.com/channel/UCokNaUG1pjHcYoKfL-QHdPw), my YouTube channel.
