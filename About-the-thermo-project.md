@@ -38,7 +38,7 @@ A `zone` is an area of a building (often a room) that you want to control the te
 The Zone Manager is a small http service that provides the thermostat UI. It relies on services to read and write configuration, and also read and write current conditions. 
 
 
-## Hardware
+## Hardware and Operating System
 Thermo assumes it is being installed on a Raspberry Pi.
 * README instructions focus on Raspbian 
 * Everything assumes an updated version of the stock python3 that ships with Raspbian
