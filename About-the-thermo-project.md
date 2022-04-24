@@ -9,6 +9,14 @@ This project seeks to automate the process of 1) listening to bluetooth thermome
 
 [Architecture diagram link](https://docs.google.com/drawings/d/1zKq6OufqpD5Jf-5vY8Ynvn4B3upaHokV5EIA2D_sQYk/edit?usp=sharing)
 
+
+
+## Hardware and Operating System
+Thermo assumes it is being installed on a Raspberry Pi.
+* README instructions focus on Raspbian 
+* Everything assumes an updated version of the stock python3 that ships with Raspbian
+* No effort to debug on other bluetooth chips is being made
+
 ## `thermo` service
 
 *`thermo.py`*
@@ -36,13 +44,6 @@ A `zone` is an area of a building (often a room) that you want to control the te
 ## Zone Manager
 
 The Zone Manager is a small http service that provides the thermostat UI. It relies on services to read and write configuration, and also read and write current conditions. 
-
-
-## Hardware and Operating System
-Thermo assumes it is being installed on a Raspberry Pi.
-* README instructions focus on Raspbian 
-* Everything assumes an updated version of the stock python3 that ships with Raspbian
-* No effort to debug on other bluetooth chips is being made
 
 
 
