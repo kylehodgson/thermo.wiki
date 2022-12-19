@@ -14,7 +14,7 @@ A jumbo epic sized user story might go something like this:
 
 # Architecture
 
-![architecture diagram](https://drive.google.com/file/d/1Ou8uG74sjDqD0kGYJg5DkD5vumICnveZ/view?usp=sharing)
+![architecture diagram](https://drive.google.com/file/d/1ijTgns7Ajge-27QBSQTO7IAU7useSyev/view?usp=share_link)
 
 
 [Architecture diagram link](https://docs.google.com/drawings/d/1zKq6OufqpD5Jf-5vY8Ynvn4B3upaHokV5EIA2D_sQYk/edit?usp=sharing)
